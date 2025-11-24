@@ -18,6 +18,11 @@ Data is stored **locally** in a SQLite database file (`data/app.db`).
 4. Then go to `http://localhost/time_management_app/login.php` to log in.
    - Test user: `test@example.com` / `password123`
 
+## 🔗 Live Demo
+
+Check the app online here: [http://kisra.byethost3.com](http://kisra.byethost3.com)
+
+
 ## Notes
 - The app uses **SQLite** so data is saved locally in `data/app.db`.
 - Comments inside each PHP/JS file explain major steps.
